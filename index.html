@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seatwork #2</title>
+  <link rel="stylesheet" href="https://pyscript.net/releases/2024.6.1/core.css">
+  <script type="module" src="https://pyscript.net/releases/2024.6.1/core.js"></script>
+  <style>
+    body {
+      font-family: Verdana, sans-serif;
+      background-color: #eef2f7;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .panel {
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 8px;
+      width: 340px;
+      border: 2px solid #f73b89;
+    }
+    h2 {
+      text-align: center;
+      color: #f73b89;
+      margin-bottom: 18px;
+      font-size: 20px;
+    }
+    label {
+      font-size: 13px;
+      display: block;
+      margin-top: 10px;
+    }
+    input[type="number"], input[type="text"] {
+      width: 100%;
+      padding: 7px;
+      margin-top: 5px;
+      border: 1px solid #aaa;
+      border-radius: 4px;
+      margin-bottom: 12px;
+    }
+    button {
+      width: 100%;
+      padding: 9px;
+      background-color: #27ae60;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 14px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    #summary, #student_info, #output {
+      margin-top: 15px;
+      padding: 10px;
+      background-color: #f0fff4;
+      border: 1px solid #27ae60;
+      border-radius: 5px;
+      font-size: 14px;
+      white-space: pre-line;
+    }
+    .subjects {
+      margin-top: 15px;
+      padding: 10px;
+      border: 1px solid #f73b89;
+      border-radius: 6px;
+      background-color: #fff5f9;
+    }
+    .subjects label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      margin-bottom: 8px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="panel">
+    <h2>OBMC GWA CALCULATOR</h2>
+
+    <label for="first_name">First Name</label>
+    <input id="first_name" type="text" placeholder="Enter first name">
+
+    <label for="last_name">Last Name</label>
+    <input id="last_name" type="text" placeholder="Enter last name">
+
+    <div class="subjects">
+      <label for="math">Math</label>
+      <input id="math" type="number" placeholder="Enter your Math Grade">
+
+      <label for="science">Science</label>
+      <input id="science" type="number" placeholder="Enter your Science Grade">
+
+      <label for="ss">Social Studies</label>
+      <input id="ss" type="number" placeholder="Enter your S.S. Grade">
+
+      <label for="english">English</label>
+      <input id="english" type="number" placeholder="Enter your English Grade">
+
+      <label for="filipino">Filipino</label>
+      <input id="filipino" type="number" placeholder="Enter your Filipino Grade">
+
+      <label for="ict">I.C.T.</label>
+      <input id="ict" type="number" placeholder="Enter your I.C.T. Grade">
+
+      <label for="pe">P.E.</label>
+      <input id="pe" type="number" placeholder="Enter your P.E. Grade">
+
+      <label for="tle">T.L.E.</label>
+      <input id="tle" type="number" placeholder="Enter your T.L.E. Grade">
+    </div>
+
+    <button py-click="general_weighted_average">Calculate GWA</button>
+
+    <div id="student_info"></div>
+    <div id="summary"></div>
+    <div id="output"></div>
+  </div>
+
+  <py-config>
+    [[fetch]]
+    files = ["main.py"]
+  </py-config>
+
+  <script type="py" src="main.py"></script>
+</body>
+</html>
